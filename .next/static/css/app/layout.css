@@ -19,7 +19,7 @@ body {
 }
 
 * {
-  @apply border-border;
+  box-sizing: border-box;
 }
 
 .scrollbar-thin {
